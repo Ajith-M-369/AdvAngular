@@ -1,0 +1,19 @@
+<div class="container-fluid">
+    <div class="row main">
+        <div class="col-6 divider">
+            <h4>Parent Component</h4>
+            <hr>
+            <button type="button" class=" btn btn-primary m-1" (click)="onSend()">Send</button>
+            <small>Click above button to send data to child component using &#64;Input Decorator</small>
+
+            <hr>
+            <h4>{{childData}}</h4>
+        </div>
+
+        <div class="col-6 divider"> 
+            <h4>Child Component</h4>         
+            <app-child [message]="sendingMessage" (toParent)="recChildData($event)"></app-child>
+        </div>
+    </div>
+</div>
+

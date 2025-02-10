@@ -1,0 +1,19 @@
+<div class="container">
+    <div class="m-5">
+        <label for="name">Data</label>
+        <!-- here #data is element reference -->
+        <input type="text" name="name" id="" #refData />
+        <button type="button" class="btn btn-primary" (click)="dataSharing()">send data</button>
+        <div>
+            <h5>get Child Component data</h5>
+            <hr>
+            <app-child></app-child>
+            <button type="button" class="btn btn-warning" (click)="accessMethodInChild()">Change Message</button>
+            {{childData}}
+        </div>
+    </div>
+
+    <div>
+        <p>element ref data : {{data}}</p>
+    </div>
+</div>

@@ -1,0 +1,37 @@
+<div class="container">
+    <h5>Parent Coponent</h5>
+    <p>View Children Methods</p>
+    <app-child></app-child>
+
+    <hr>
+    <div class="group">
+       <div class="items">
+        <label for="fname">First Name : </label>
+        <input type="text" name="fname" id="" #info>
+       </div>
+       <div class="items">
+        <label for="lname">Last Name : </label>
+        <input type="text" name="lname" id="" #info>
+       </div>
+       <div class="btn">
+        <button type="button" class="btn btn-warning" (click)="submit()">Quary Selector</button>
+       </div>
+    </div>
+    <hr>
+    <div>
+        <p>Query List Details</p>
+        <h5>First Name is {{data[0]}} and Last Name is {{data[1]}}</h5>
+    </div>
+</div>
+
+<div class="container">
+    <h5>QueryListing the child component</h5>
+    <hr>
+    <div>
+        <app-child></app-child>
+        <app-child></app-child>
+        <app-child></app-child>
+        <app-child></app-child>
+        <app-child></app-child>
+    </div>
+</div>

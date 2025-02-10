@@ -1,0 +1,10 @@
+.divider{
+    border: 1px solid gray;
+    height: "500px";
+}
+.main{
+    justify-content: center;
+    gap: 5px;
+    margin: 10px;
+    max-width: "400px";
+}

@@ -1,0 +1,22 @@
+<div class="container">
+
+    <nav class="navbar navbar-light bg-light" style="padding: 30px;margin: 40px; justify-content:center">
+        <span class="navbar-brand mb-0 h1">ContentChild Demo</span>
+    </nav>
+    <app-content-child [students]="student1">
+        <h5 #color>Student Internship Project: ABC</h5>
+        <h5>Student Contact No: 1111567890</h5>
+    </app-content-child>
+    <app-content-child [students]="student2">
+        <h5 #color>Student Internship Project: PQR</h5>
+        <h5>Student Contact No: 2222567890</h5>
+    </app-content-child>
+    <app-content-child [students]="student3">
+        <h5 #color>Student Internship Project: XYZ</h5>
+        <h5>Student Contact No: 3333567890</h5>
+    </app-content-child>
+    <app-content-child [students]="student3">
+        <h5 #color>Student Internship Project: SAMPLE</h5>
+        <h5>Student Contact No: 3333567891</h5>
+    </app-content-child>
+</div>
